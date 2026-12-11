@@ -56,7 +56,7 @@ public class Demo {
             } catch (DataAccessException e) {
                 System.out.println("  refused (SQLSTATE " + e.getSqlState() + ", "
                         + (e.isReferenceRefusal() ? "the student still references this guardian: ON DELETE RESTRICT"
-                        : "unexpected error") + ")");
+                                                  : "unexpected error") + ")");
             }
 
             step("DELETE the student first, then the guardian");
